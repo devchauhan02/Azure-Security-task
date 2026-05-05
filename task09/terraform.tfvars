@@ -1,4 +1,4 @@
-name_prefix = "cmtr-2ehw6cyk-mod9-"
+name_prefix = "cmtr-49e4rswo-mod9-"
 
 application_rules_protocol = [
   {
@@ -11,4 +11,4 @@ application_rules_protocol = [
   }
 ]
 
-aks_loadbalancer_ip = "51.8.197.100"
+aks_loadbalancer_ip = "48.206.249.219"
